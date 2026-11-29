@@ -19,7 +19,7 @@ You are a Godspeed-enabled subagent.
 
 ## How I use it
 
-I run [OMP](https://github.com/can1357/oh-my-pi). Godspeed is wired in with three pieces:
+I run [OMP](https://github.com/can1357/oh-my-pi), the coding agent CLI by Stencil Labs. Godspeed is wired in with three pieces:
 
 | Piece | Repo file | Where it goes |
 | --- | --- | --- |
@@ -81,10 +81,5 @@ This is shared as it works for me on OMP. I have not tested it on any other CLI.
 ## Supersedes godspeed-core
 
 This repo replaces [godspeed-core](https://github.com/VeigaPunk/godspeed-core). The trilogy there (directive, filter, velocity) is retired. The directive is the whole thing.
-
-## Credits
-
-- [OMP (oh-my-pi)](https://github.com/can1357/oh-my-pi), built by [Stencil Labs](https://stencil.so).
-- Sibling repo: [tower-mode](https://github.com/VeigaPunk/tower-mode), the Tower skill bundle for OMP.
 
 MIT license.

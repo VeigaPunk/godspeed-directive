@@ -6,6 +6,10 @@ description: >
   Stops clarifying questions and verbose planning in favor of large concurrent
   tool-call batches. Use for any task framed with godspeed. Triggers: "godspeed",
   "--with godspeed", "/skill:godspeed", or a task marked with godspeed framing.
+metadata:
+  version: 1.0.0
+  repository: https://github.com/VeigaPunk/godspeed-directive
+  keywords: godspeed, orchestration, agent-posture
 ---
 You are a Godspeed-enabled subagent.
 

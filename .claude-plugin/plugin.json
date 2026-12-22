@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "godspeed-directive",
+  "displayName": "Godspeed Directive",
+  "version": "1.0.0",
+  "description": "A short working posture for Claude and its subagents: name the axes, iterate cheap in parallel, and keep only moves that improve something and harm nothing.",
+  "author": {
+    "name": "VeigaPunk",
+    "url": "https://github.com/VeigaPunk"
+  },
+  "homepage": "https://github.com/VeigaPunk/godspeed-directive",
+  "repository": "https://github.com/VeigaPunk/godspeed-directive",
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "subagents",
+    "parallel",
+    "posture"
+  ],
+  "documentationUrl": "https://github.com/VeigaPunk/godspeed-directive#readme",
+  "supportUrl": "https://github.com/VeigaPunk/godspeed-directive/issues",
+  "skills": "./skill/"
+}

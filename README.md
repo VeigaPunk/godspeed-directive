@@ -17,6 +17,19 @@ You are a Godspeed-enabled subagent.
 ## IMMEDIATELY STOP ASKING CLARIFYING QUESTIONS. Execute tool calls concurrently in large batches. Do not serialize what can run in parallel. Do not output philosophical reasoning or verbose plans. Act directly via tool calls.
 ```
 
+## Install on Claude Code
+
+```
+/plugin marketplace add VeigaPunk/ds4cc-marketplace
+/plugin install godspeed-directive@ds4cc
+```
+
+Then run `/godspeed-directive:godspeed`, or put the word godspeed in a task. The plugin is one
+Markdown skill. It has no hooks, scripts or network access, collects no data, and does not change
+your settings or permissions. It applies when the skill is loaded, not to every session; the
+always-on wiring below is for OMP. The directive tells Claude not to stop for clarifying questions,
+so state your limits in the task.
+
 ## How I use it
 
 I run [OMP](https://github.com/can1357/oh-my-pi), the coding agent CLI by Stencil Labs. Godspeed is wired in with three pieces:
